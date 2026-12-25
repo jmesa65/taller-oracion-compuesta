@@ -24,7 +24,7 @@ Creada por Joaquín Mesa con ayuda de IA (nivel 4 del [MIAE](https://jjdeharo.gi
 - Relativas con antecedente: CN. Sin antecedente: libres y semilibres, con función de SN o de S. Adverbial.
 - Adverbiales internas: CC. Externas e ilativas: modificador oracional. Consecutivas y comparativas: complemento del grupo cuantificado.
 - Las sustantivas de verbo conjugado no son atributo (copulativas inversas).
-- Referencias: NGLE y GTG de la RAE y materiales del curso.
+- Referencias: NGLE y GTG de la RAE.
 
 ## Uso
 
