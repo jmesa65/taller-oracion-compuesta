@@ -1,6 +1,6 @@
 # Taller de la oración compuesta
 
-Aplicación interactiva de un solo archivo HTML para que el alumnado de Bachillerato de personas adultas (Educación Permanente) analice la oración compuesta con andamiaje: modelos, pruebas, avisos de error frecuente, listas de comprobación y progreso guardado en el navegador.
+Aplicación interactiva de un solo archivo HTML para que el alumnado de Bachillerato analice la oración compuesta con andamiaje: modelos, pruebas, avisos de error frecuente, listas de comprobación y progreso guardado en el navegador.
 
 Creada por Joaquín Mesa con ayuda de IA (nivel 4 del [MIAE](https://jjdeharo.github.io/miae/v2.1/es/#nivel-4) de Juan José de Haro).
 
