@@ -8,7 +8,7 @@ Creada por Joaquín Mesa con ayuda de IA (nivel 4 del [MIAE](https://jjdeharo.gi
 
 1. **Oración**: se elige del banco o se escribe una propia.
 2. **Verbos**: localizar los predicados (formas no personales incluidas).
-3. **Nexos**: marcar y clasificar los nexos, con las cuatro pruebas del «que» y la lista de comprobación.
+3. **Nexos**: marcar y clasificar los nexos, con cuatro pruebas del «que» y la lista de comprobación.
 4. **Delimitación**: marcar la matriz y los corchetes (subordinadas y miembros coordinados o yuxtapuestos), indicar dentro de qué está cada uno y ver las cajas anidadas.
 5. **Conexión y clasificación**: una tarjeta por corchete. La conexión (coordinación, subordinación, yuxtaposición) se hereda de la clase del nexo; si es subordinación aparece su clasificación (sustantiva, de relativo, adverbial) con funciones y pruebas.
 6. **Revisión final**: estado de las listas, reflexión, validación con el banco, informe descargable y sugerencia de contraste con el tutor de IA y con el profesor.
