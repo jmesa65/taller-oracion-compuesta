@@ -20,7 +20,7 @@ Creada por Joaquín Mesa con ayuda de IA (nivel 4 del [MIAE](https://jjdeharo.gi
 ## Criterios teóricos
 
 - Tres conexiones: coordinación, subordinación y yuxtaposición. Las preposiciones no son nexos. Los marcadores discursivos (*es decir*, *o sea*, *por consiguiente*, *no obstante*…) no son nexos.
-- La coordinación exige un nexo coordinante del inventario cerrado, en posición intermedia, sin función y entre miembros equifuncionales. La supresión no se usa como criterio.
+- La coordinación exige un nexo coordinante del inventario cerrado, en posición intermedia, sin función y entre miembros equifuncionales. 
 - Relativas con antecedente: CN. Sin antecedente: libres y semilibres, con función de SN o de adverbio.
 - Adverbiales internas: CC. Externas e ilativas: modificador oracional. Consecutivas y comparativas: complemento del grupo cuantificado.
 - Las sustantivas de verbo conjugado no son atributo (copulativas inversas).
