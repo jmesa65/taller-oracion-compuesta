@@ -1,4 +1,5 @@
 # Taller de la oración compuesta
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25662466.svg)](https://doi.org/10.5281/zenodo.25662466)
 
 Aplicación interactiva de un solo archivo HTML para que el alumnado de Bachillerato analice la oración compuesta con andamiaje: modelos, pruebas, avisos de error frecuente, listas de comprobación y progreso guardado en el navegador.
