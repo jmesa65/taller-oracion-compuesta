@@ -23,6 +23,7 @@ La aplicación solo responde de las oraciones de su banco: en ellas corrige y va
 
 - Tres conexiones: coordinación, subordinación y yuxtaposición. Las preposiciones no son nexos. Los marcadores discursivos (*es decir*, *o sea*, *por consiguiente*, *no obstante*…) no son nexos.
 - La coordinación exige un nexo coordinante del inventario cerrado, en posición intermedia, sin función y entre miembros equifuncionales. El inventario incluye conjunciones (*y*, *e*, *ni*, *o*, *u*, *pero*, *mas*, *sino (que)*), locuciones (*o bien*, *así como*) y correlativos (*ni… ni*, *o… o*, *ya… ya*, *bien… bien*, *tanto… como*, *no solo… sino (que) también*, entre otros).
+- Los nexos subordinantes forman una clase abierta: conjunciones (*que*, *si*, *aunque*) y locuciones conjuntivas (*siempre que*, *de modo que*, *visto que*, *en cuanto*).
 - Relativas con antecedente: CN. Sin antecedente: libres y semilibres, con función de SN o de S. Adverbial.
 - Adverbiales internas: CC. Externas e ilativas: modificador oracional. Consecutivas y comparativas: complemento del grupo cuantificado.
 - Las sustantivas de verbo conjugado no son atributo (copulativas inversas).
